@@ -80,7 +80,7 @@ Every figure is also saved in `notebooks/figures/` as a PNG with the numbers beh
 
 - The CIGRE European MV benchmark feeder in PSCAD, the network this emitter is meant to be connected to:
   P. Bhattarai, R. Maharjan, "Open-source PSCAD/EMTDC implementation and validation of the CIGRE European
-  MV benchmark network," accepted for PESIM 2027, Beijing. Preprint doi:10.13140/RG.2.2.16467.95521/1;
+  MV benchmark network". Preprint doi:10.13140/RG.2.2.16467.95521/;
   code doi:10.5281/zenodo.22663701.
 
 ## Cite
